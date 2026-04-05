@@ -1,0 +1,15 @@
+| Tahapan    | Fitur                                   | Status         |
+| ---------- | --------------------------------------- | -------------- |
+| ✅ Step 1   | Struktur database final & dummy         | ✔️ Selesai     |
+| ✅ Step 2   | Modul registrasi peserta & admin        | ✔️ Selesai     |
+| ✅ Step 3   | Login peserta (modal AJAX)              | ✔️ Selesai     |
+| ✅ Step 4   | Dashboard peserta                       | ✔️ Selesai     |
+| ✅ Step 5   | Upload materi (video, modul PDF)        | ✔️ Selesai     |
+| ✅ Step 6   | Proteksi copas soal, disable klik kanan | ✔️ Selesai     |
+| ✅ Step 7   | Ujian + Timer dari DB + hasil realtime  | ✔️ Selesai     |
+| ✅ Step 8   | Sertifikat otomatis (PDF + QRCode)      | ✔️ Selesai     |
+| ✅ Step 9   | Front Page materi (Card list)           | ✔️ Selesai     |
+| ✅ Step 10  | Validasi sesi ujian oleh admin          | ✔️ Selesai     |
+| 🔜 Step 11  | Notifikasi WA lulus/gagal               | ⏳ Next         |
+| 🔜 Step 12  | Integrasi API Monitoring Statistik      | ⏳ Next         |
+| 🔜 Step 13  | Try Out ASN 13 Juni 2025                | 🚀 Target live |

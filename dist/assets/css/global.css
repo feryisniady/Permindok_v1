@@ -1,0 +1,9 @@
+/* Tambahkan global style agar tidak bentrok dengan template */
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Pastikan DataTables tampil dengan baik */
+.dataTables_wrapper {
+    padding: 10px;
+}

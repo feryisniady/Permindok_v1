@@ -1,0 +1,5 @@
+<FilesMatch "\.(php|php5|phtml|phar)$">
+    Deny from all
+</FilesMatch>
+Options -Indexes
+php_flag engine off

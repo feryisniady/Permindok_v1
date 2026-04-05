@@ -1,0 +1,4 @@
+<FilesMatch "\.(php|exe|sh)$">
+    Deny from all
+</FilesMatch>
+Options -Indexes

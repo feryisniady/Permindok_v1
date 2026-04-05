@@ -1,0 +1,1789 @@
+Response Code: 404
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>failure</status>
+  <statuscode>404</statuscode>
+  <message>Wrong path, file/folder does not exist</message>
+ </meta>
+ <data/>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>1718</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1740323603</stime>
+  <parent/>
+  <expiration/>
+  <token>GWaTnPG9pjeo6F5</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/role_export.pdf</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>application/pdf</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>255516</item_source>
+  <file_source>255516</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/role_export.pdf</file_target>
+  <item_size>11033</item_size>
+  <item_mtime>1740323600</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/GWaTnPG9pjeo6F5</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>1719</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1740324375</stime>
+  <parent/>
+  <expiration/>
+  <token>4TgnW7sCL8z7QKZ</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/Ecommerce_Dashboard_—_Stisla.pdf</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>application/pdf</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>255521</item_source>
+  <file_source>255521</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/Ecommerce_Dashboard_—_Stisla.pdf</file_target>
+  <item_size>14442</item_size>
+  <item_mtime>1740324372</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/4TgnW7sCL8z7QKZ</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>1721</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1740325865</stime>
+  <parent/>
+  <expiration/>
+  <token>tBSXm8KSsLfnDRA</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/5__Permintaan_Kuesioner_SPI_SPSI.pdf</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>application/pdf</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>255532</item_source>
+  <file_source>255532</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/5__Permintaan_Kuesioner_SPI_SPSI.pdf</file_target>
+  <item_size>34576</item_size>
+  <item_mtime>1740325862</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/tBSXm8KSsLfnDRA</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>1722</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1740326245</stime>
+  <parent/>
+  <expiration/>
+  <token>Ljg3tLyTL7X3bra</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN</path>
+  <item_type>folder</item_type>
+  <item_permissions>31</item_permissions>
+  <mimetype>httpd/unix-directory</mimetype>
+  <has_preview></has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>231836</item_source>
+  <file_source>231836</file_source>
+  <file_parent>231458</file_parent>
+  <file_target>/LHKPN</file_target>
+  <item_size>489805778</item_size>
+  <item_mtime>1740326242</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/Ljg3tLyTL7X3bra</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>1723</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1740326628</stime>
+  <parent/>
+  <expiration/>
+  <token>6k2zzZNsqBYjgFn</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/Surat_Pesanan_Belanja_Jasa_Internet_Service_Provider.pdf</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>application/pdf</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>255554</item_source>
+  <file_source>255554</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/Surat_Pesanan_Belanja_Jasa_Internet_Service_Provider.pdf</file_target>
+  <item_size>202109</item_size>
+  <item_mtime>1740326624</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/6k2zzZNsqBYjgFn</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>1724</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1740327999</stime>
+  <parent/>
+  <expiration/>
+  <token>RogmbzCP5PoJ7Ts</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/images.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>245971</item_source>
+  <file_source>245971</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/images.jpg</file_target>
+  <item_size>7655</item_size>
+  <item_mtime>1740327996</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/RogmbzCP5PoJ7Ts</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>1752</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1740467072</stime>
+  <parent/>
+  <expiration/>
+  <token>5toFm9zr47nNA4J</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/images1.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>256746</item_source>
+  <file_source>256746</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/images1.jpg</file_target>
+  <item_size>7655</item_size>
+  <item_mtime>1740467070</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/5toFm9zr47nNA4J</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>1755</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1740484749</stime>
+  <parent/>
+  <expiration/>
+  <token>qBCNst2e5wd4GSz</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/bullying.jpeg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>257303</item_source>
+  <file_source>257303</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/bullying.jpeg</file_target>
+  <item_size>58161</item_size>
+  <item_mtime>1740484747</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/qBCNst2e5wd4GSz</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>1795</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1740759294</stime>
+  <parent/>
+  <expiration/>
+  <token>XC72XM7K9tJJiPB</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/Photo_Yoyo.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>257964</item_source>
+  <file_source>257964</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/Photo_Yoyo.jpg</file_target>
+  <item_size>170246</item_size>
+  <item_mtime>1740759293</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/XC72XM7K9tJJiPB</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>1906</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1742297825</stime>
+  <parent/>
+  <expiration/>
+  <token>jpYzeSzpXzG6pdJ</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/RUP_-_Penyedia.pdf</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>application/pdf</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>327145</item_source>
+  <file_source>327145</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/RUP_-_Penyedia.pdf</file_target>
+  <item_size>134859</item_size>
+  <item_mtime>1742297824</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/jpYzeSzpXzG6pdJ</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>1950</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1742790320</stime>
+  <parent/>
+  <expiration/>
+  <token>zLrgNrTMqqHq7DJ</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/itda.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>327976</item_source>
+  <file_source>327976</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/itda.jpg</file_target>
+  <item_size>478422</item_size>
+  <item_mtime>1742790318</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/zLrgNrTMqqHq7DJ</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>1952</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1742830570</stime>
+  <parent/>
+  <expiration/>
+  <token>wroLSCkRkDLoqeQ</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/22e76e55-b27d-4f98-8544-293a6fdcd655.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>328027</item_source>
+  <file_source>328027</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/22e76e55-b27d-4f98-8544-293a6fdcd655.jpg</file_target>
+  <item_size>79624</item_size>
+  <item_mtime>1742830568</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/wroLSCkRkDLoqeQ</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3351</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1760625920</stime>
+  <parent/>
+  <expiration/>
+  <token>mas8H7Jt24659Xz</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/09__LATIHAN_3.pdf</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>application/pdf</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>676090</item_source>
+  <file_source>676090</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/09__LATIHAN_3.pdf</file_target>
+  <item_size>386285</item_size>
+  <item_mtime>1760625905</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/mas8H7Jt24659Xz</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3352</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1760626681</stime>
+  <parent/>
+  <expiration/>
+  <token>JRF4QywbLBni7HK</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/Photo_Doni.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>676098</item_source>
+  <file_source>676098</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/Photo_Doni.jpg</file_target>
+  <item_size>40276</item_size>
+  <item_mtime>1760626662</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/JRF4QywbLBni7HK</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3921</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769603657</stime>
+  <parent/>
+  <expiration/>
+  <token>S85zYdnPsdTc8MA</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/BNMP.png</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/png</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>816884</item_source>
+  <file_source>816884</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/BNMP.png</file_target>
+  <item_size>250881</item_size>
+  <item_mtime>1769603656</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/S85zYdnPsdTc8MA</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3922</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769603687</stime>
+  <parent/>
+  <expiration/>
+  <token>qt2t4xmLkr3ncPJ</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/BNMP1.png</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/png</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>816885</item_source>
+  <file_source>816885</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/BNMP1.png</file_target>
+  <item_size>250881</item_size>
+  <item_mtime>1769603686</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/qt2t4xmLkr3ncPJ</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3923</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769604449</stime>
+  <parent/>
+  <expiration/>
+  <token>4FZjjwwsNDSmaxn</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/Pas_Photo.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>817035</item_source>
+  <file_source>817035</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/Pas_Photo.jpg</file_target>
+  <item_size>44857</item_size>
+  <item_mtime>1769604448</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/4FZjjwwsNDSmaxn</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3924</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769604502</stime>
+  <parent/>
+  <expiration/>
+  <token>NP9mtdCLGwHR84t</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/Pas_Photo1.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>817036</item_source>
+  <file_source>817036</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/Pas_Photo1.jpg</file_target>
+  <item_size>44857</item_size>
+  <item_mtime>1769604501</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/NP9mtdCLGwHR84t</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3925</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769604567</stime>
+  <parent/>
+  <expiration/>
+  <token>KrtajdTsza9P29N</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/Pas_Photo2.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>817037</item_source>
+  <file_source>817037</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/Pas_Photo2.jpg</file_target>
+  <item_size>44857</item_size>
+  <item_mtime>1769604565</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/KrtajdTsza9P29N</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3926</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769616013</stime>
+  <parent/>
+  <expiration/>
+  <token>A74RX8gASAGkwXL</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/STS_SOTH_jpeg.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>817057</item_source>
+  <file_source>817057</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/STS_SOTH_jpeg.jpg</file_target>
+  <item_size>635108</item_size>
+  <item_mtime>1769616011</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/A74RX8gASAGkwXL</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3927</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769616020</stime>
+  <parent/>
+  <expiration/>
+  <token>fkfDqfxtL9ZkHSE</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/STS_SOTH_jpeg1.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>817058</item_source>
+  <file_source>817058</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/STS_SOTH_jpeg1.jpg</file_target>
+  <item_size>635108</item_size>
+  <item_mtime>1769616019</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/fkfDqfxtL9ZkHSE</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3928</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769616028</stime>
+  <parent/>
+  <expiration/>
+  <token>PJgXpa6cjjpw8kQ</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/STS_SOTH_jpeg2.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>817059</item_source>
+  <file_source>817059</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/STS_SOTH_jpeg2.jpg</file_target>
+  <item_size>635108</item_size>
+  <item_mtime>1769616026</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/PJgXpa6cjjpw8kQ</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3931</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769664355</stime>
+  <parent/>
+  <expiration/>
+  <token>Fz3osd859wwGJFA</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/jaga-icon.png</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/png</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>817392</item_source>
+  <file_source>817392</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/jaga-icon.png</file_target>
+  <item_size>50597</item_size>
+  <item_mtime>1769664354</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/Fz3osd859wwGJFA</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3932</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769664407</stime>
+  <parent/>
+  <expiration/>
+  <token>L23dmmcrXwEymaG</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/jaga-icon1.png</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/png</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>817393</item_source>
+  <file_source>817393</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/jaga-icon1.png</file_target>
+  <item_size>50597</item_size>
+  <item_mtime>1769664406</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/L23dmmcrXwEymaG</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3933</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769669547</stime>
+  <parent/>
+  <expiration/>
+  <token>jtNs9AKtYT8cSfC</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/alun_alun_trunojoyo.jpeg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>817479</item_source>
+  <file_source>817479</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/alun_alun_trunojoyo.jpeg</file_target>
+  <item_size>75207</item_size>
+  <item_mtime>1769669544</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/jtNs9AKtYT8cSfC</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3934</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769669558</stime>
+  <parent/>
+  <expiration/>
+  <token>f7i6qZZEqZqEJ9m</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/alun_alun_trunojoyo1.jpeg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>817480</item_source>
+  <file_source>817480</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/alun_alun_trunojoyo1.jpeg</file_target>
+  <item_size>75207</item_size>
+  <item_mtime>1769669555</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/f7i6qZZEqZqEJ9m</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3935</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769669690</stime>
+  <parent/>
+  <expiration/>
+  <token>eaezQ8DnxQKq35z</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/22e76e55-b27d-4f98-8544-293a6fdcd655.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>817553</item_source>
+  <file_source>817553</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/22e76e55-b27d-4f98-8544-293a6fdcd655.jpg</file_target>
+  <item_size>79624</item_size>
+  <item_mtime>1769669687</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/eaezQ8DnxQKq35z</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3936</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769673895</stime>
+  <parent/>
+  <expiration/>
+  <token>2YTzQP8cB4L5E2F</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/STS_SOTH_jpeg.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>817057</item_source>
+  <file_source>817057</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/STS_SOTH_jpeg.jpg</file_target>
+  <item_size>635108</item_size>
+  <item_mtime>1769673892</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/2YTzQP8cB4L5E2F</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3937</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769674311</stime>
+  <parent/>
+  <expiration/>
+  <token>LweZ4pAbRSSNDYT</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/STS_SOTH_jpeg1.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>817058</item_source>
+  <file_source>817058</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/STS_SOTH_jpeg1.jpg</file_target>
+  <item_size>635108</item_size>
+  <item_mtime>1769674308</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/LweZ4pAbRSSNDYT</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3938</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769676766</stime>
+  <parent/>
+  <expiration/>
+  <token>KJAdWbJmFG6dFzK</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/alun_alun_terbesar_di_kabupaten_sampang.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>817895</item_source>
+  <file_source>817895</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/alun_alun_terbesar_di_kabupaten_sampang.jpg</file_target>
+  <item_size>639116</item_size>
+  <item_mtime>1769676763</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/KJAdWbJmFG6dFzK</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3939</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769693586</stime>
+  <parent/>
+  <expiration/>
+  <token>zYA3kkHzp4bSNem</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/alun_alun_terbesar_di_kabupaten_sampang1.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>817918</item_source>
+  <file_source>817918</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/alun_alun_terbesar_di_kabupaten_sampang1.jpg</file_target>
+  <item_size>639116</item_size>
+  <item_mtime>1769693583</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/zYA3kkHzp4bSNem</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3940</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769694411</stime>
+  <parent/>
+  <expiration/>
+  <token>zbwGDfBBn2tdkeb</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/jaga-icon2.png</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/png</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>817925</item_source>
+  <file_source>817925</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/jaga-icon2.png</file_target>
+  <item_size>50597</item_size>
+  <item_mtime>1769694408</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/zbwGDfBBn2tdkeb</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 0
+Response: 
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3941</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769698716</stime>
+  <parent/>
+  <expiration/>
+  <token>4E6YS3HpDfdkBcQ</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/Pas_Photo1.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>817036</item_source>
+  <file_source>817036</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/Pas_Photo1.jpg</file_target>
+  <item_size>44857</item_size>
+  <item_mtime>1769698711</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/4E6YS3HpDfdkBcQ</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3942</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769698817</stime>
+  <parent/>
+  <expiration/>
+  <token>aC2EizcPq8LpbsJ</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/STS_SOTH_jpeg2.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>817059</item_source>
+  <file_source>817059</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/STS_SOTH_jpeg2.jpg</file_target>
+  <item_size>635108</item_size>
+  <item_mtime>1769698813</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/aC2EizcPq8LpbsJ</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3943</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769733899</stime>
+  <parent/>
+  <expiration/>
+  <token>6qGkjcqZ5MkBo88</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/alun_alun_terbesar_di_kabupaten_sampang2.jpg</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/jpeg</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>817941</item_source>
+  <file_source>817941</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/alun_alun_terbesar_di_kabupaten_sampang2.jpg</file_target>
+  <item_size>639116</item_size>
+  <item_mtime>1769733897</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/6qGkjcqZ5MkBo88</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3992</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769842955</stime>
+  <parent/>
+  <expiration/>
+  <token>8tPsN3cdDSBNf5B</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/BNMP.png</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/png</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>818414</item_source>
+  <file_source>818414</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/BNMP.png</file_target>
+  <item_size>250881</item_size>
+  <item_mtime>1769842953</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/8tPsN3cdDSBNf5B</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+
+Response Code: 200
+Response: <?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>200</statuscode>
+  <message>OK</message>
+ </meta>
+ <data>
+  <id>3993</id>
+  <share_type>3</share_type>
+  <uid_owner>fery</uid_owner>
+  <displayname_owner>Fery Isniady</displayname_owner>
+  <permissions>17</permissions>
+  <can_edit>1</can_edit>
+  <can_delete>1</can_delete>
+  <stime>1769842979</stime>
+  <parent/>
+  <expiration/>
+  <token>iP6LWrriDd4oHPF</token>
+  <uid_file_owner>fery</uid_file_owner>
+  <note></note>
+  <label></label>
+  <displayname_file_owner>Fery Isniady</displayname_file_owner>
+  <path>/LHKPN/BNMP1.png</path>
+  <item_type>file</item_type>
+  <item_permissions>27</item_permissions>
+  <mimetype>image/png</mimetype>
+  <has_preview>1</has_preview>
+  <storage_id>home::fery</storage_id>
+  <storage>95</storage>
+  <item_source>818415</item_source>
+  <file_source>818415</file_source>
+  <file_parent>231836</file_parent>
+  <file_target>/BNMP1.png</file_target>
+  <item_size>250881</item_size>
+  <item_mtime>1769842977</item_mtime>
+  <share_with/>
+  <share_with_displayname>(Shared link)</share_with_displayname>
+  <password/>
+  <send_password_by_talk></send_password_by_talk>
+  <url>https://ruangdata.sampangkab.go.id/index.php/s/iP6LWrriDd4oHPF</url>
+  <mail_send>1</mail_send>
+  <hide_download>0</hide_download>
+  <attributes/>
+ </data>
+</ocs>
+

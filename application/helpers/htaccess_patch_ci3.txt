@@ -1,0 +1,25 @@
+# SECURITY PATCH FOR CI3 PROJECT
+
+# Prevent directory browsing
+Options -Indexes
+
+# Disable access to sensitive files
+<FilesMatch "(\.env|composer\.lock|composer\.json|package\.json|\.git|\.htaccess)">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# MIME sniffing protection
+Header set X-Content-Type-Options "nosniff"
+
+# Clickjacking protection
+Header set X-Frame-Options "DENY"
+
+# HSTS for HTTPS
+Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+
+# Content Security Policy
+Header set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'"
+
+# Remove X-Powered-By header
+Header unset X-Powered-By

@@ -1,0 +1,15 @@
+/* ============================================================
+   CUSTOM OVERRIDE - SITEMANAPIP (lebih readable, kontras tinggi)
+   ============================================================ */
+
+/* --- Global font & warna --- */
+html, body {
+    font-size: 15px !important;     /* nyaman utk dashboard */
+    font-weight: 500;               /* sedikit lebih tebal */
+}
+
+/* --- Breadcrumb / text muted diperkuat sedikit --- */
+.text-muted {
+    color: #666 !important;
+    font-size: 14px !important;
+}

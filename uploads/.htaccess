@@ -1,0 +1,7 @@
+# Blokir eksekusi file berbahaya
+<FilesMatch "\.(php|phar|sh|exe|bat|js)$">
+  Deny from all
+</FilesMatch>
+
+# Nonaktifkan directory listing
+Options -Indexes
